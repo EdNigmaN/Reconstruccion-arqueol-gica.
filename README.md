@@ -1,1 +1,1 @@
-# Reconstruccion-arqueol-gica.
+# Reconstruccion-arqueologica.
